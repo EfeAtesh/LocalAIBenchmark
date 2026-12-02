@@ -2,12 +2,13 @@
 
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)]()
 [![Platform](https://img.shields.io/badge/Platform-Android-lightgrey)]()
-[![Platform](https://img.shields.io/badge/Platform-IOS-lightgrey)]()
+[![Platform](https://img.shields.io/badge/Platform-iOS-lightgrey)]()
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-1.9%2B-orange)]()
 
 **LocalAIBenchmark** is an Android application designed for tech reviewers, developers, and AI enthusiasts to evaluate On-Device AI (Edge AI) inference performance on smartphones. The app runs controlled Small Language Model (SLM) benchmarks using Google's **Gemma 3 1B** model via Google MediaPipe GenAI LLM Inference API and reports real-time system metrics (CPU clock speed, CPU usage, RAM utilization, and tokens-per-second throughput).
 
+iOS version is coming soon this December!   
 ---
 
 ## Important: Model File Prerequisite
